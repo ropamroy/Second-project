@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+
+
+#headerSection {
+  background-color: #1A1244;
+}
+
+#headerSection-navber {
+
+  display: flex;
+  margin: 0 80px;
+  justify-content: space-between;
+  text-align: center;
+  height: 50px;
+  padding-bottom: 15px;
+
+
+}
+
+#headerSection-navber div {
+  color: white;
+}
+
+#headerSection-navber ul {
+  display: flex;
+  color: white;
+
+
+}
+
+#headerSection-navber ul li {
+  list-style-type: none;
+  margin: 10px 5px;
+
+}
+
+#headerSection-navber ul li a {
+  text-decoration: none;
+  color: white;
+  border: 1px solid rgba(128, 128, 128, 0.11);
+  padding: 7px 15px;
+  transition: 1s;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+#headerSection-navber ul li a:hover {
+  background-color: black;
+  color: red;
+}
+
+/* hreo area code start heare  */
+
+header {
+  background-image: url(image/headerPic.jpg)
+}
