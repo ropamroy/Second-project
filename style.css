@@ -5,11 +5,12 @@ body {
 
 
 
-#headerSection {
+nav {
   background-color: #1A1244;
+  border-bottom: 5px solid #401E63;
 }
 
-#headerSection-navber {
+#navSection-navber {
 
   display: flex;
   margin: 0 80px;
@@ -19,26 +20,27 @@ body {
   padding-bottom: 15px;
 
 
+
 }
 
-#headerSection-navber div {
+#navSection-navber div {
   color: white;
 }
 
-#headerSection-navber ul {
+#navSection-navber ul {
   display: flex;
   color: white;
 
 
 }
 
-#headerSection-navber ul li {
+#navSection-navber ul li {
   list-style-type: none;
   margin: 10px 5px;
 
 }
 
-#headerSection-navber ul li a {
+#navSection-navber ul li a {
   text-decoration: none;
   color: white;
   border: 1px solid rgba(128, 128, 128, 0.11);
@@ -49,7 +51,7 @@ body {
   font-size: 20px;
 }
 
-#headerSection-navber ul li a:hover {
+#navSection-navber ul li a:hover {
   background-color: black;
   color: red;
 }
@@ -57,5 +59,43 @@ body {
 /* hreo area code start heare  */
 
 header {
-  background-image: url(image/headerPic.jpg)
+  background-image: url(image/headerPic.jpg);
+  padding: 200px 0;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.heroArea {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.heroArea input {
+  width: 500px;
+  height: 40px;
+  font-size: 20px;
+  padding: 0px 20px;
+  border-radius: 5px;
+  border: 2px solid rgb(240, 236, 236);
+
+
+
+}
+
+.heroArea-Icon {
+  background-color: green;
+  color: red;
+  font-size: 25px;
+  width: 60px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: -10px;
+  border: 2px solid rgb(240, 235, 235);
 }
